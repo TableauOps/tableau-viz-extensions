@@ -4,7 +4,7 @@
     <default-locale>en_US</default-locale>
     <name>KPI Card</name>
     <description>Configurable KPI card with trend chart and period-over-period comparison.</description>
-    <author name="vizyourdata" email="18519187+vizyourdata@users.noreply.github.com" organization="vizyourdata" website="https://github.com/vizyourdata"/>
+    <author name="TableauOps" email="eric.summers@tableauops.com" organization="TableauOps" website="https://tableauops.com"/>
     <min-api-version>1.12</min-api-version>
     <source-location>
       <url>http://localhost:1111/index.html</url>

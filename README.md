@@ -30,4 +30,14 @@ See the README inside each extension folder for full instructions.
 
 ## License
 
-[MIT](LICENSE).
+Licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) and
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for attribution of bundled
+third-party code (Tableau's Extensions API, under its own MIT license).
+
+> **Not affiliated with, authorized by, or endorsed by Tableau Software or
+> Salesforce.** "Tableau" is a trademark of its respective owner and is used
+> here only to describe compatibility.
+
+---
+
+Built and maintained by [TableauOps](https://tableauops.com).
