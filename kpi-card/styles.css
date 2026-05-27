@@ -1,0 +1,30 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background: #FFFFFF;
+}
+
+body {
+  font-family: 'Raleway', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+}
+
+body.dialog {
+  background: #F5F6F8;
+  overflow: auto;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* The dialog page renders the config card with its own padding/shadow. */
+body.dialog #root {
+  padding: 0;
+}

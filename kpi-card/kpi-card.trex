@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest manifest-version="0.1" xmlns="http://www.tableau.com/xml/extension_manifest">
+  <worksheet-extension id="com.tableauops.kpi-card.viz" extension-version="1.3.0">
+    <default-locale>en_US</default-locale>
+    <name>KPI Card</name>
+    <description>Configurable KPI card with trend chart and period-over-period comparison.</description>
+    <author name="vizyourdata" email="18519187+vizyourdata@users.noreply.github.com" organization="vizyourdata" website="https://github.com/vizyourdata"/>
+    <min-api-version>1.12</min-api-version>
+    <source-location>
+      <url>http://localhost:1111/index.html</url>
+
+    </source-location>
+    <icon>iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABmJLR0QA/wD/AP+gvaeTAAAAB3RJTUUH6AUKEiMS6V5OGQAAABl0RVh0Q29tbWVudABDcmVhdGVkIHdpdGggR0lNUFeBDhcAAABdSURBVHja7c+xDQAgDMRA/sPvooERCG/QJHFHQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPAHvwEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEABVDQo6HgAAAABJRU5ErkJggg==</icon>
+    <permissions>
+      <permission>full data</permission>
+    </permissions>
+    <context-menu>
+      <configure-context-menu-item/>
+    </context-menu>
+    <encoding id="value">
+      <display-name>Value</display-name>
+    </encoding>
+    <encoding id="time">
+      <display-name>Time</display-name>
+    </encoding>
+    <encoding id="detail">
+      <display-name>Detail</display-name>
+    </encoding>
+  </worksheet-extension>
+</manifest>
